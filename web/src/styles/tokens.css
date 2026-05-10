@@ -1,0 +1,189 @@
+/* ============================================================
+   Apex Roofing Co. — Design Tokens
+   Source of truth: design-system.tokens.json
+   Run: 20260509T1200-roofing
+   ============================================================ */
+
+:root {
+  /* --- Color: Light theme --- */
+  --color-background: #faf8f5;
+  --color-surface: #ffffff;
+  --color-inset: #f0ede8;
+  --color-overlay: rgba(15, 25, 35, 0.65);
+  --color-border: #e2ddd6;
+  --color-text: #0f1923;
+  --color-text-muted: #4a5568;
+  --color-text-on-dark: #faf8f5;
+  --color-text-inverse: #faf8f5;
+
+  --color-primary: #0f1923;
+  --color-primary-hover: #1d2b35;
+  --color-primary-foreground: #faf8f5;
+  --color-accent: #d4750a;
+  --color-accent-hover: #b8620a;
+  --color-accent-foreground: #ffffff;
+  --color-accent-muted: #fff3e0;
+
+  --color-destructive: #c0392b;
+  --color-destructive-foreground: #ffffff;
+  --color-success: #2e7d32;
+  --color-warning: #d4750a;
+  --color-info: #1565c0;
+
+  --color-focus-ring: #d4750a;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f1923;
+  --color-input: #ffffff;
+  --color-ring: #d4750a;
+
+  /* --- Color: Dark surface sections (on-page, not theme switch) --- */
+  --color-dark-bg: #0f1923;
+  --color-dark-surface: #1d2b35;
+  --color-dark-border: #2d3f4f;
+  --color-dark-text: #faf8f5;
+  --color-dark-text-muted: #94a3b8;
+
+  /* --- Typography --- */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  --font-size-display-1-mobile: 48px;
+  --font-size-display-1-desktop: 72px;
+  --font-size-display-2-mobile: 36px;
+  --font-size-display-2-desktop: 56px;
+  --font-size-h1-mobile: 32px;
+  --font-size-h1-desktop: 48px;
+  --font-size-h2-mobile: 28px;
+  --font-size-h2-desktop: 36px;
+  --font-size-h3-mobile: 22px;
+  --font-size-h3-desktop: 28px;
+  --font-size-h4-mobile: 18px;
+  --font-size-h4-desktop: 22px;
+  --font-size-lead-mobile: 18px;
+  --font-size-lead-desktop: 21px;
+  --font-size-body: 16px;
+  --font-size-body-sm: 14px;
+  --font-size-overline: 12px;
+  --font-size-label: 12px;
+  --font-size-caption: 12px;
+
+  --font-line-height-display: 1.05;
+  --font-line-height-h1: 1.15;
+  --font-line-height-h2: 1.2;
+  --font-line-height-h3: 1.25;
+  --font-line-height-lead: 1.6;
+  --font-line-height-body: 1.65;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-display: 800;
+
+  --letter-spacing-display: -0.03em;
+  --letter-spacing-heading: -0.02em;
+  --letter-spacing-body: 0em;
+  --letter-spacing-overline: 0.1em;
+  --letter-spacing-label: 0.05em;
+
+  /* --- Spacing --- */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --space-section-y-desktop: 96px;
+  --space-section-y-tablet: 64px;
+  --space-section-y-mobile: 48px;
+  --space-container-x-desktop: 80px;
+  --space-container-x-tablet: 40px;
+  --space-container-x-mobile: 24px;
+  --space-card-padding: 24px;
+
+  /* --- Radius --- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-card: 12px;
+  --radius-hero: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* --- Shadow --- */
+  --shadow-xs: 0 1px 2px rgba(15, 25, 35, 0.06);
+  --shadow-sm: 0 2px 6px rgba(15, 25, 35, 0.08);
+  --shadow-md: 0 4px 16px rgba(15, 25, 35, 0.1);
+  --shadow-lg: 0 8px 32px rgba(15, 25, 35, 0.12);
+  --shadow-xl: 0 16px 48px rgba(15, 25, 35, 0.14);
+  --shadow-accent: 0 4px 16px rgba(212, 117, 10, 0.25);
+  --shadow-focus: 0 0 0 3px rgba(212, 117, 10, 0.35);
+
+  /* --- Motion --- */
+  --motion-duration-instant: 0ms;
+  --motion-duration-fast: 120ms;
+  --motion-duration-base: 200ms;
+  --motion-duration-slow: 280ms;
+  --motion-duration-cinematic: 320ms;
+  --motion-easing-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-easing-out: cubic-bezier(0, 0, 0.2, 1);
+  --motion-easing-in: cubic-bezier(0.4, 0, 1, 1);
+  --motion-easing-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-stagger-base: 60ms;
+  --motion-stagger-headline: 80ms;
+
+  /* --- Z-index --- */
+  --z-below: -1;
+  --z-base: 0;
+  --z-raised: 10;
+  --z-sticky: 40;
+  --z-nav: 50;
+  --z-overlay: 60;
+  --z-modal: 70;
+  --z-toast: 80;
+  --z-tooltip: 90;
+
+  /* --- Mobile nav --- */
+  --mobile-nav-height: 64px;
+}
+
+/* ============================================================
+   Dark theme — [data-theme="dark"]
+   ============================================================ */
+[data-theme="dark"] {
+  --color-background: #0a1018;
+  --color-surface: #111927;
+  --color-inset: #1d2b35;
+  --color-overlay: rgba(0, 0, 0, 0.72);
+  --color-border: #2d3f4f;
+  --color-text: #eee9e2;
+  --color-text-muted: #94a3b8;
+  --color-text-on-dark: #eee9e2;
+  --color-text-inverse: #0a1018;
+
+  --color-primary: #d4750a;
+  --color-primary-hover: #b8620a;
+  --color-primary-foreground: #0a1018;
+  --color-accent: #e8870a;
+  --color-accent-hover: #cc7209;
+  --color-accent-foreground: #0a1018;
+  --color-accent-muted: rgba(212, 117, 10, 0.15);
+
+  --color-card: #111927;
+  --color-card-foreground: #eee9e2;
+  --color-input: #1d2b35;
+  --color-ring: #e8870a;
+  --color-focus-ring: #e8870a;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.4);
+  --shadow-focus: 0 0 0 3px rgba(232, 135, 10, 0.4);
+}
